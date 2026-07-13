@@ -61,8 +61,6 @@ export const StatusBar: React.FC<StatusBarProps> = ({ onOpenPalette }) => {
       </div>
 
       <div className="status-right">
-        <span>{personalInfo.birthPlace}</span>
-        <span style={{ color: 'var(--border-color)' }}>|</span>
         <span>{timeStr}</span>
       </div>
     </footer>

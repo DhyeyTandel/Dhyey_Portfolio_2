@@ -25,7 +25,6 @@ export interface PersonalInfo {
   linkedinUrl: string;
   email: string;
   venue: string;
-  birthPlace: string;
   uptime: string;
   status: string;
 }
@@ -39,7 +38,6 @@ export const personalInfo: PersonalInfo = {
   linkedinUrl: "https://linkedin.com/in/dhyey-tandel",
   email: "dhyeytandel2005@gmail.com",
   venue: "bengaluru / remote",
-  birthPlace: "vadodara-born",
   uptime: ">99.9%",
   status: "mkt: open",
 };
