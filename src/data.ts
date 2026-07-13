@@ -141,12 +141,12 @@ export const projects: Project[] = [
 ];
 
 export const logEvents: LogEvent[] = [
-  { timestamp: "2025-05", tag: "SCHNEIDER", message: "internship.started — Software Engineering Intern at Bengaluru" },
-  { timestamp: "2025-06", tag: "SCHNEIDER", message: "sql.lifecycles — cut reporting runtime 168h -> 12h (-98% delay)" },
-  { timestamp: "2025-06", tag: "SCHNEIDER", message: "etl.pipeline — built Python pipeline saving 34h/week manual work" },
-  { timestamp: "2025-07", tag: "SCHNEIDER", message: "azure.upload — automated inventory upload of 40M items/week" },
-  { timestamp: "2025-07", tag: "SCHNEIDER", message: "api.testing — covered 40 endpoints, resolved 20+ bugs before prod" },
-  { timestamp: "2025-07", tag: "SCHNEIDER", message: "internship.completed — software engineering credits certified" },
+  { timestamp: "2025-05", tag: "SCHNEIDER ELECTRIC", message: "internship.started — Software Engineering Intern at Bengaluru" },
+  { timestamp: "2025-06", tag: "SCHNEIDER ELECTRIC", message: "sql.lifecycles — cut reporting runtime 168h -> 12h (-98% delay)" },
+  { timestamp: "2025-06", tag: "SCHNEIDER ELECTRIC", message: "etl.pipeline — built Python pipeline saving 34h/week manual work" },
+  { timestamp: "2025-07", tag: "SCHNEIDER ELECTRIC", message: "azure.upload — automated inventory upload of 40M items/week" },
+  { timestamp: "2025-07", tag: "SCHNEIDER ELECTRIC", message: "api.testing — covered 40 endpoints, resolved 20+ bugs before prod" },
+  { timestamp: "2025-07", tag: "SCHNEIDER ELECTRIC", message: "internship.completed — software engineering credits certified" },
   { timestamp: "2025-09", tag: "MIT-BENGALURU", message: "B.Tech CS terms — focus on distributed systems, networking, OS" },
   { timestamp: "2025-11", tag: "SHLD", message: "ai-shield dual engine network sniffing active" },
   { timestamp: "2026-02", tag: "FLUX", message: "FluxMQ released — distributed Kafka-like message log with zero loss" },
