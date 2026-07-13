@@ -930,3 +930,87 @@ body::after {
   display: flex;
   justify-content: space-between;
 }
+
+/* 9. Mobile Screen Refinements (<600px) */
+@media (max-width: 600px) {
+  .workspace-container {
+    padding: 8px 8px 48px 8px; /* Tighter margins, keeps bottom status bar gap */
+  }
+  
+  .workspace-grid {
+    gap: 12px; /* Tighter module gaps */
+  }
+
+  .module-body {
+    padding: 10px; /* Less interior panel padding */
+  }
+
+  .id-name {
+    font-size: 26px; /* Fit name on one line if possible */
+  }
+  
+  .id-role {
+    font-size: 11px;
+  }
+  
+  .bracket-btn {
+    font-size: 10.5px;
+    padding: 2px 4px;
+  }
+
+  .market-price-value {
+    font-size: 18px;
+  }
+
+  .ob-row {
+    font-size: 11px;
+  }
+
+  .positions-table td {
+    padding: 8px 6px;
+    font-size: 11px;
+  }
+
+  .drawer-inner {
+    padding: 12px 14px;
+  }
+
+  .spec-item {
+    font-size: 11px;
+  }
+
+  .log-content {
+    font-size: 11px;
+    max-height: 200px;
+  }
+
+  .readme-p {
+    font-size: 11.5px;
+    line-height: 1.5;
+  }
+
+  .ticket-grid {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .field-value input, .field-value textarea {
+    font-size: 11px;
+  }
+
+  .submit-btn {
+    padding: 8px;
+    font-size: 11px;
+  }
+
+  /* Status Bar details optimization for mobile */
+  .status-bar {
+    font-size: 10px;
+    padding: 0 8px;
+  }
+
+  .status-left span {
+    display: none !important; /* Hide status details & pipeline separators to fit button */
+  }
+}
+
