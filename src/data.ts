@@ -153,7 +153,7 @@ export const logEvents: LogEvent[] = [
   { timestamp: "2025-11", tag: "SHLD", message: "ai-shield dual engine network sniffing active" },
   { timestamp: "2026-02", tag: "FLUX", message: "FluxMQ released — distributed Kafka-like message log with zero loss" },
   { timestamp: "2026-02", tag: "QNTA", message: "QuantArena price-time priority matching engine live" },
-  { timestamp: "2026-07", tag: "SYS", message: "system active at Vadodara — open to 2026 swe internships" },
+  { timestamp: "2026-07", tag: "SYS", message: "system active at Bengaluru — open to 2026 swe internships" },
 ];
 
 export const readmeParagraphs: string[] = [
